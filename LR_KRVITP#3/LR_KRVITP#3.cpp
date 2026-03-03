@@ -3,7 +3,9 @@ using namespace std;
 
 int main()
 {
-	cout << "Hello World!\n"
+	setlocale(LC_ALL, "Russian");
+		
+	cout << "Привет, Мир!\n"
 		<< "This is LR#3!\n"
-		<< "The master branch will be in English.";
+		<< "Ветка 1 будет на русском языке.";
 }
